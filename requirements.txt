@@ -1,0 +1,2 @@
+ttkbootstrap>=1.8.3
+tkinterdnd2>=0.3.0
